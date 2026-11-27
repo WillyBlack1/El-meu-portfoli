@@ -5,8 +5,8 @@ body {
 
 form{
   display: grid;
-  grid-template-columns: 300px;
-
+  grid-template-columns: 300px   ;
+           
 }
 
 img {
